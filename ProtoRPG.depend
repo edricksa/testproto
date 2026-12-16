@@ -1,0 +1,47 @@
+# depslib dependency file v1.0
+1796799898 source:d:\programminginc\protorpg\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	"memory_tracker.h"
+	"map.h"
+	"engine.h"
+	"combat.h"
+	"inventory.h"
+
+1796279852 d:\programminginc\protorpg\memory_tracker.h
+	<stdlib.h>
+
+1796279291 d:\programminginc\protorpg\map.h
+
+1796281884 source:d:\programminginc\protorpg\map.c
+	<stdio.h>
+	<string.h>
+	"memory_tracker.h"
+	"map.h"
+
+1796799873 source:d:\programminginc\protorpg\engine.c
+	<stdio.h>
+	"memory_tracker.h"
+	"engine.h"
+
+1796799866 d:\programminginc\protorpg\engine.h
+
+1796799383 source:d:\programminginc\protorpg\combat.c
+	<stdio.h>
+	"memory_tracker.h"
+	"combat.h"
+
+1796799391 d:\programminginc\protorpg\combat.h
+
+1796799401 d:\programminginc\protorpg\inventory.h
+	"combat.h"
+
+1796799964 source:d:\programminginc\protorpg\inventory.c
+	<stdio.h>
+	<string.h>
+	"memory_tracker.h"
+	"combat.h"
+	"inventory.h"
+
